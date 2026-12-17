@@ -35,12 +35,12 @@ listadoArchivos(){
 
 contarArchivos(){
         echo "el número de archivos en el directorio actual es:"
-        ls -l |wc -l
+        ls | wc -l
         echo ""
 }
 
 
-while  [ "$opcion"!=6 ]; do
+while  [ "$opcion" != 6 ]; do
         echo "1. Crea un directorio en la carpeta de pruebas"
         echo "2. Crea un archivo de texto"
         echo "3. Comprueba si existe un fichero"

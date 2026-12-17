@@ -1,6 +1,6 @@
 #!/bin/bash
 read -p "introduce la nota (1-10)" nota
-if [ "$nota" -le "10" ]; then
+if [ "$nota" -ge 0 ] && [ "$nota" -le 10 ]; then
         case "$nota" in
                 [0-4]) echo "suspendido";;
                 5) echo "suficiente" ;;
